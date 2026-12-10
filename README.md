@@ -1,5 +1,3 @@
-Alexdude52
-
 Hello there!!
 
 I'm currently a pre-engineering student at Crowder College.
