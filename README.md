@@ -7,3 +7,4 @@ I'm looking to help with any engineering, computer, or hand related related proj
 Ask me about Starship.
 How to reach me: alexblanset@spaceviewworks.com
 Fun fact: I survived the 2011 Joplin Tornado.
+<br>
